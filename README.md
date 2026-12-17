@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/paneertikkadedo/DSA/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/paneertikkadedo/DSA/tree/master/0410-split-array-largest-sum) |
 | [0485-max-consecutive-ones](https://github.com/paneertikkadedo/DSA/tree/master/0485-max-consecutive-ones) |
+| [0494-target-sum](https://github.com/Adityaa-200x/DSA/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/paneertikkadedo/DSA/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/paneertikkadedo/DSA/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/paneertikkadedo/DSA/tree/master/0704-binary-search) |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/paneertikkadedo/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/paneertikkadedo/DSA/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/paneertikkadedo/DSA/tree/master/0410-split-array-largest-sum) |
+| [0494-target-sum](https://github.com/Adityaa-200x/DSA/tree/master/0494-target-sum) |
 | [0542-01-matrix](https://github.com/paneertikkadedo/DSA/tree/master/0542-01-matrix) |
 ## Math
 |  |
@@ -169,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0257-binary-tree-paths](https://github.com/paneertikkadedo/DSA/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/Adityaa-200x/DSA/tree/master/0494-target-sum) |
 ## Matrix
 |  |
 | ------- |
@@ -199,4 +202,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0735-asteroid-collision](https://github.com/Adityaa-200x/DSA/tree/master/0735-asteroid-collision) |
 | [2211-count-collisions-on-a-road](https://github.com/Adityaa-200x/DSA/tree/master/2211-count-collisions-on-a-road) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Adityaa-200x/DSA/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/Adityaa-200x/DSA/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
